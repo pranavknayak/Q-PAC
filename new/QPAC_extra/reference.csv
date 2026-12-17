@@ -1,0 +1,245 @@
+split,id,annotation,prediction,status,intent
+targeted,ICA001,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q0'
+targeted,ICA002,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q1'
+targeted,ICA003,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q2'
+targeted,ICA004,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q3'
+targeted,ICA005,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q4'
+targeted,ICA006,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q5'
+targeted,ICA007,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q0'
+targeted,ICA008,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q3'
+targeted,ICA009,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q3'
+targeted,ICA010,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q3'
+targeted,ICA011,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q3'
+targeted,ICA012,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q3'
+targeted,ICA013,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q0'
+targeted,ICA014,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q1'
+targeted,ICA015,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q4'
+targeted,ICA016,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q3'
+targeted,ICA017,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q2'
+targeted,ICA018,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q1'
+targeted,ICA019,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,Expected selected = 'q0'
+targeted,ICA020,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA021,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA022,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA023,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA024,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA025,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA026,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA027,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q0'
+targeted,ICA028,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q1'
+targeted,ICA029,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA030,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q3'
+targeted,ICA031,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q4'
+targeted,ICA032,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA033,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA034,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q0'
+targeted,ICA035,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA036,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q4'
+targeted,ICA037,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q6'
+targeted,ICA038,IncorrectDecisionToMeasure,not a bug,mismatch,Expected selected = 'q2'
+targeted,ICA039,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2']"
+targeted,ICA040,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3']"
+targeted,ICA041,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4']"
+targeted,ICA042,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4', 'q5']"
+targeted,ICA043,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4', 'q5', 'q6']"
+targeted,ICA044,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7']"
+targeted,ICA045,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2']"
+targeted,ICA046,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3']"
+targeted,ICA047,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4']"
+targeted,ICA048,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4', 'q5']"
+targeted,ICA049,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4', 'q5', 'q6']"
+targeted,ICA050,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7']"
+targeted,ICA051,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2']"
+targeted,ICA052,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3']"
+targeted,ICA053,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4']"
+targeted,ICA054,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4', 'q5']"
+targeted,ICA055,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4', 'q5', 'q6']"
+targeted,ICA056,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7']"
+targeted,ICA057,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q0', 'q1', 'q2']"
+targeted,ICA058,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q2', 'q1', 'q0']"
+targeted,ICA059,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q3', 'q2', 'q1', 'q0']"
+targeted,ICA060,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA061,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q5', 'q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA062,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q6', 'q5', 'q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA063,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q7', 'q6', 'q5', 'q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA064,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q2', 'q1', 'q0']"
+targeted,ICA065,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q3', 'q2', 'q1', 'q0']"
+targeted,ICA066,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA067,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q5', 'q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA068,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q6', 'q5', 'q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA069,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q7', 'q6', 'q5', 'q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA070,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q2', 'q1', 'q0']"
+targeted,ICA071,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q3', 'q2', 'q1', 'q0']"
+targeted,ICA072,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA073,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q5', 'q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA074,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q6', 'q5', 'q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA075,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q7', 'q6', 'q5', 'q4', 'q3', 'q2', 'q1', 'q0']"
+targeted,ICA076,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q2', 'q1', 'q0']"
+targeted,ICA077,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q0']"
+targeted,ICA078,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q0']"
+targeted,ICA079,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q0']"
+targeted,ICA080,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q5', 'q0']"
+targeted,ICA081,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q0']"
+targeted,ICA082,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q0']"
+targeted,ICA083,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q0']"
+targeted,ICA084,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q0']"
+targeted,ICA085,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q0']"
+targeted,ICA086,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q5', 'q0']"
+targeted,ICA087,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q0']"
+targeted,ICA088,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q0']"
+targeted,ICA089,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q0']"
+targeted,ICA090,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q0']"
+targeted,ICA091,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q0']"
+targeted,ICA092,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q5', 'q0']"
+targeted,ICA093,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q0']"
+targeted,ICA094,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q0']"
+targeted,ICA095,IncorrectDecisionToMeasure,IncorrectDecisionToMeasure,match,"Expected selected = ['q1', 'q2', 'q0']"
+targeted,NI001,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 3 independent 32-shot batches. Simulated Bernoulli p=0.05, seed 730. Using only 2 inflates variance by 3/2."
+targeted,NI002,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.1, seed 731. Using only 3 inflates variance by 4/3."
+targeted,NI003,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.15, seed 732. Using only 4 inflates variance by 5/4."
+targeted,NI004,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.2, seed 733. Using only 5 inflates variance by 6/5."
+targeted,NI005,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.25, seed 734. Using only 6 inflates variance by 7/6."
+targeted,NI006,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.3, seed 735. Using only 2 inflates variance by 4/2."
+targeted,NI007,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.35, seed 736. Using only 3 inflates variance by 5/3."
+targeted,NI008,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.4, seed 737. Using only 4 inflates variance by 6/4."
+targeted,NI009,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.45, seed 738. Using only 5 inflates variance by 7/5."
+targeted,NI010,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.5, seed 739. Using only 6 inflates variance by 8/6."
+targeted,NI011,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.55, seed 740. Using only 2 inflates variance by 5/2."
+targeted,NI012,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.6, seed 741. Using only 3 inflates variance by 6/3."
+targeted,NI013,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.65, seed 742. Using only 4 inflates variance by 7/4."
+targeted,NI014,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.7, seed 743. Using only 5 inflates variance by 8/5."
+targeted,NI015,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.75, seed 744. Using only 6 inflates variance by 9/6."
+targeted,NI016,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.8, seed 745. Using only 2 inflates variance by 6/2."
+targeted,NI017,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.85, seed 746. Using only 3 inflates variance by 7/3."
+targeted,NI018,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.9, seed 747. Using only 4 inflates variance by 8/4."
+targeted,NI019,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.95, seed 748. Using only 5 inflates variance by 9/5."
+targeted,NI020,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 3 independent 32-shot batches. Simulated Bernoulli p=0.05, seed 749. Using only 2 inflates variance by 3/2."
+targeted,NI021,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.1, seed 750. Using only 3 inflates variance by 4/3."
+targeted,NI022,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.15, seed 751. Using only 4 inflates variance by 5/4."
+targeted,NI023,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.2, seed 752. Using only 5 inflates variance by 6/5."
+targeted,NI024,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.25, seed 753. Using only 6 inflates variance by 7/6."
+targeted,NI025,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.3, seed 754. Using only 2 inflates variance by 4/2."
+targeted,NI026,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.35, seed 755. Using only 3 inflates variance by 5/3."
+targeted,NI027,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.4, seed 756. Using only 4 inflates variance by 6/4."
+targeted,NI028,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.45, seed 757. Using only 5 inflates variance by 7/5."
+targeted,NI029,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.5, seed 758. Using only 6 inflates variance by 8/6."
+targeted,NI030,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.55, seed 759. Using only 2 inflates variance by 5/2."
+targeted,NI031,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.6, seed 760. Using only 3 inflates variance by 6/3."
+targeted,NI032,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.65, seed 761. Using only 4 inflates variance by 7/4."
+targeted,NI033,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.7, seed 762. Using only 5 inflates variance by 8/5."
+targeted,NI034,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.75, seed 763. Using only 6 inflates variance by 9/6."
+targeted,NI035,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.8, seed 764. Using only 2 inflates variance by 6/2."
+targeted,NI036,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.85, seed 765. Using only 3 inflates variance by 7/3."
+targeted,NI037,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.9, seed 766. Using only 4 inflates variance by 8/4."
+targeted,NI038,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.95, seed 767. Using only 5 inflates variance by 9/5."
+targeted,NI039,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 3 independent 32-shot batches. Simulated Bernoulli p=0.05, seed 768. Using only 2 inflates variance by 3/2."
+targeted,NI040,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.1, seed 769. Using only 3 inflates variance by 4/3."
+targeted,NI041,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.15, seed 770. Using only 4 inflates variance by 5/4."
+targeted,NI042,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.2, seed 771. Using only 5 inflates variance by 6/5."
+targeted,NI043,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.25, seed 772. Using only 6 inflates variance by 7/6."
+targeted,NI044,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.3, seed 773. Using only 2 inflates variance by 4/2."
+targeted,NI045,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.35, seed 774. Using only 3 inflates variance by 5/3."
+targeted,NI046,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.4, seed 775. Using only 4 inflates variance by 6/4."
+targeted,NI047,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.45, seed 776. Using only 5 inflates variance by 7/5."
+targeted,NI048,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.5, seed 777. Using only 6 inflates variance by 8/6."
+targeted,NI049,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.55, seed 778. Using only 2 inflates variance by 5/2."
+targeted,NI050,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.6, seed 779. Using only 3 inflates variance by 6/3."
+targeted,NI051,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.65, seed 780. Using only 4 inflates variance by 7/4."
+targeted,NI052,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.7, seed 781. Using only 5 inflates variance by 8/5."
+targeted,NI053,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.75, seed 782. Using only 6 inflates variance by 9/6."
+targeted,NI054,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.8, seed 783. Using only 2 inflates variance by 6/2."
+targeted,NI055,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.85, seed 784. Using only 3 inflates variance by 7/3."
+targeted,NI056,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.9, seed 785. Using only 4 inflates variance by 8/4."
+targeted,NI057,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.95, seed 786. Using only 5 inflates variance by 9/5."
+targeted,NI058,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 3 independent 32-shot batches. Simulated Bernoulli p=0.05, seed 787. Using only 2 inflates variance by 3/2."
+targeted,NI059,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.1, seed 788. Using only 3 inflates variance by 4/3."
+targeted,NI060,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.15, seed 789. Using only 4 inflates variance by 5/4."
+targeted,NI061,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.2, seed 790. Using only 5 inflates variance by 6/5."
+targeted,NI062,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.25, seed 791. Using only 6 inflates variance by 7/6."
+targeted,NI063,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.3, seed 792. Using only 2 inflates variance by 4/2."
+targeted,NI064,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.35, seed 793. Using only 3 inflates variance by 5/3."
+targeted,NI065,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.4, seed 794. Using only 4 inflates variance by 6/4."
+targeted,NI066,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.45, seed 795. Using only 5 inflates variance by 7/5."
+targeted,NI067,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.5, seed 796. Using only 6 inflates variance by 8/6."
+targeted,NI068,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.55, seed 797. Using only 2 inflates variance by 5/2."
+targeted,NI069,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.6, seed 798. Using only 3 inflates variance by 6/3."
+targeted,NI070,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.65, seed 799. Using only 4 inflates variance by 7/4."
+targeted,NI071,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.7, seed 800. Using only 5 inflates variance by 8/5."
+targeted,NI072,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.75, seed 801. Using only 6 inflates variance by 9/6."
+targeted,NI073,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.8, seed 802. Using only 2 inflates variance by 6/2."
+targeted,NI074,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.85, seed 803. Using only 3 inflates variance by 7/3."
+targeted,NI075,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.9, seed 804. Using only 4 inflates variance by 8/4."
+targeted,NI076,IncorrectNumberOfSamples,IncorrectNumberOfSamples,match,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.95, seed 805. Using only 5 inflates variance by 9/5."
+targeted,NI077,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 3 independent 32-shot batches. Simulated Bernoulli p=0.05, seed 806. Using only 2 inflates variance by 3/2."
+targeted,NI078,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.1, seed 807. Using only 3 inflates variance by 4/3."
+targeted,NI079,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.15, seed 808. Using only 4 inflates variance by 5/4."
+targeted,NI080,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.2, seed 809. Using only 5 inflates variance by 6/5."
+targeted,NI081,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.25, seed 810. Using only 6 inflates variance by 7/6."
+targeted,NI082,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.3, seed 811. Using only 2 inflates variance by 4/2."
+targeted,NI083,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.35, seed 812. Using only 3 inflates variance by 5/3."
+targeted,NI084,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.4, seed 813. Using only 4 inflates variance by 6/4."
+targeted,NI085,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.45, seed 814. Using only 5 inflates variance by 7/5."
+targeted,NI086,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.5, seed 815. Using only 6 inflates variance by 8/6."
+targeted,NI087,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 5 independent 128-shot batches. Simulated Bernoulli p=0.55, seed 816. Using only 2 inflates variance by 5/2."
+targeted,NI088,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.6, seed 817. Using only 3 inflates variance by 6/3."
+targeted,NI089,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.65, seed 818. Using only 4 inflates variance by 7/4."
+targeted,NI090,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.7, seed 819. Using only 5 inflates variance by 8/5."
+targeted,NI091,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.75, seed 820. Using only 6 inflates variance by 9/6."
+targeted,NI092,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 6 independent 256-shot batches. Simulated Bernoulli p=0.8, seed 821. Using only 2 inflates variance by 6/2."
+targeted,NI093,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 7 independent 32-shot batches. Simulated Bernoulli p=0.85, seed 822. Using only 3 inflates variance by 7/3."
+targeted,NI094,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 8 independent 64-shot batches. Simulated Bernoulli p=0.9, seed 823. Using only 4 inflates variance by 8/4."
+targeted,NI095,IncorrectNumberOfSamples,not a bug,mismatch,"Estimate Pr(1) using all 9 independent 128-shot batches. Simulated Bernoulli p=0.95, seed 824. Using only 5 inflates variance by 9/5."
+open,S01,IncorrectStandardGate,IncorrectStandardGate,match,Prepare |1> on wire zero
+open,S02,IncorrectInit,IncorrectHadamard,mismatch,Prepare |+> on wire one
+open,S03,IncorrectInit,IncorrectInit,match,Copy wire zero into a clean target
+open,S04,IncorrectStandardGate,IncorrectStandardGate,match,Produce a Bell pair
+open,S05,IncorrectInit,not a bug,mismatch,Move an excitation to wire two
+open,S06,IncorrectStandardGate,IncorrectStandardGate,match,Undo the phase on the superposition
+open,S07,IncorrectHadamard|IncorrectStandardGate,IncorrectHadamard|IncorrectStandardGate,match,Recover the computational basis after H
+open,S08,IncorrectInit,IncorrectInit,match,Compute XOR on wire two for input 11
+open,S09,IncorrectInit,IncorrectInit,match,Compute AND into wire two
+open,S10,IncorrectInit,IncorrectInit,match,Prepare a three-wire GHZ state
+open,S11,UnknownPattern,not a bug,unscored,Rotate by a quarter turn about Y
+open,S12,UnknownPattern,not a bug,unscored,Implement a negative X rotation
+open,S13,IncorrectMeasurement,ExcessiveMeasurements|IncorrectMeasurement,mismatch,Read the excited wire into bit zero
+open,S14,IncorrectMeasurement,not a bug,mismatch,Save wire zero in the most significant bit
+open,S15,IncorrectInit,not a bug,mismatch,Restore wire one to zero
+open,S16,IncorrectStandardGate,IncorrectStandardGate,match,Mark the 11 amplitude with a minus sign
+open,S17,IncorrectInit,not a bug,mismatch,Implement a controlled swap when wire zero is set
+open,S18,IncorrectHadamard|IncorrectStandardGate,IncorrectHadamard|IncorrectStandardGate,match,Convert a relative minus to a deterministic one
+open,S19,IncorrectStandardGate,IncorrectStandardGate,match,Prepare the positive Y eigenstate
+open,S20,IncorrectInit,IncorrectInit,match,Entangle the endpoints
+open,S21,UnknownPattern,not a bug,unscored,Estimate probability of 11
+open,S22,UnknownPattern,not a bug,unscored,Return the most frequent outcome
+open,S23,UnknownPattern,not a bug,unscored,Read bit zero from a displayed result
+open,S24,UnknownPattern,not a bug,unscored,Decode a binary key
+open,S25,UnknownPattern,not a bug,unscored,Compute parity of a bit string
+open,S26,UnknownPattern,not a bug,unscored,Estimate Z expectation
+open,S27,UnknownPattern,not a bug,unscored,Compute Born probability
+open,S28,UnknownPattern,not a bug,unscored,Normalize amplitudes in L2
+open,S29,UnknownPattern,not a bug,unscored,Compute pure state overlap squared
+open,S30,UnknownPattern,not a bug,unscored,Convert a phase in turns to radians
+open,S31,UnknownPattern,not a bug,unscored,Preserve fractional frequency
+open,S32,UnknownPattern,not a bug,unscored,Handle an unseen outcome
+open,S33,UnknownPattern,not a bug,unscored,Use distinct circuits in a sweep
+open,S34,UnknownPattern,not a bug,unscored,Preserve the unmodified reference
+open,S35,UnknownPattern,not a bug,unscored,Retain the composed circuit
+open,S36,UnknownPattern,not a bug,unscored,Apply a pulse three times
+open,S37,UnknownPattern,not a bug,unscored,Return the inverse of a phase circuit
+open,S38,UnknownPattern,not a bug,unscored,Report parallel depth
+open,S39,UnknownPattern,not a bug,unscored,Keep the bound copy
+open,S40,UnknownPattern,not a bug,unscored,Report the number of basis states
+upstream,10283,UnknownPattern,not a bug,unscored,Parameter binding moves to the custom circuit.
+upstream,11355,UnknownPattern,not a bug,unscored,Invalid plugin option changes category. Neither configuration establishes a working repair.
+upstream,11950,IncorrectStandardGate,IncorrectHadamard|IncorrectInit|IncorrectStandardGate,mismatch,X becomes H and the classical condition changes. The condition is not exercised on an unwritten register.
+upstream,12801,UnknownPattern,not a bug,unscored,Controlled operation annotation and drawing options.
+upstream,7149,UnknownPattern,not a bug,unscored,Job header moves to circuit metadata.
+upstream,7317,UnknownPattern,not a bug,unscored,Scheduling and job submission. The upstream fix references undefined circuit_t.
+upstream,7445,UnknownPattern,not a bug,unscored,Tensor construction changes from in-place to out-of-place.
+upstream,7507,UnknownPattern,not a bug,unscored,Hamiltonian representation changes.
+upstream,7631,UnknownPattern,not a bug,unscored,State encoding changes with the same wires and state.
+upstream,8025,UnknownPattern,not a bug,unscored,Operator conversion method changes.
+upstream,8126,UnknownPattern,not a bug,unscored,Evolution synthesis API and order change.
+upstream,8402,UnknownPattern,not a bug,unscored,Outer circuit receives a name.
+upstream,8918,UnknownPattern,not a bug,unscored,Transpile a diagonal operation before simulation.
+upstream,9514,IncorrectInit,IncorrectMeasurement,mismatch,Controlled rotation construction and circuit width change. The upstream rewrite changes the register layout.

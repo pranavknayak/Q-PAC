@@ -1,0 +1,1 @@
+Controlled rotation construction and circuit width change. The upstream rewrite changes the register layout.

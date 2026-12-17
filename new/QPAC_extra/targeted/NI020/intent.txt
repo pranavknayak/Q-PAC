@@ -1,0 +1,1 @@
+Estimate Pr(1) using all 3 independent 32-shot batches. Simulated Bernoulli p=0.05, seed 749. Using only 2 inflates variance by 3/2.

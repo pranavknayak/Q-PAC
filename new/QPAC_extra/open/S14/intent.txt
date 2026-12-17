@@ -1,0 +1,1 @@
+Save wire zero in the most significant bit

@@ -1,0 +1,1 @@
+Invalid plugin option changes category. Neither configuration establishes a working repair.

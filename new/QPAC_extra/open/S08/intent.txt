@@ -1,0 +1,1 @@
+Compute XOR on wire two for input 11

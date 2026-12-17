@@ -1,0 +1,1 @@
+Compute parity of a bit string

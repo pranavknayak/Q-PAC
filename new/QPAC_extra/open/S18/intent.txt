@@ -1,0 +1,1 @@
+Convert a relative minus to a deterministic one

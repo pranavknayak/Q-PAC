@@ -1,0 +1,1 @@
+Estimate Pr(1) using all 4 independent 64-shot batches. Simulated Bernoulli p=0.1, seed 750. Using only 3 inflates variance by 4/3.
